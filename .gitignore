@@ -1,0 +1,7 @@
+results/
+evaluation_results/
+.vscode/
+visualization/
+
+*.zip
+*.tar.gz
