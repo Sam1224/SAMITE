@@ -23,7 +23,7 @@
 
 ## Datasets
 
-Currently, we only provide the instructions for LaSOT and LaSOT-ext datasets, the inference on other datasets would be available after paper acceptance.
+Currently, we only provide the instructions for LaSOT and LaSOT-ext datasets, the inference on other datasets would be available a bit later.
 
 - You can download LaSOT and LaSOT-ext with the following command:
   ```
